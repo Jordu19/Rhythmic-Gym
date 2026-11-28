@@ -3,10 +3,16 @@
   "dir": "ltr",
   "display": "standalone",
   "name": "jordu19.github",
-  "orientation": "any",
+  "orientation": "portrait",
   "scope": "/",
   "short_name": "jordu19.github",
   "start_url": "/",
   "theme_color": "#ffffff",
-  "id": "j19rs"
+  "id": "j19rs",
+  "description": "A rhythmic first sight randomizer",
+  "lang": "it",
+  "display_override": [
+    "minimal-ui",
+    "window-controls-overlay"
+  ]
 }
