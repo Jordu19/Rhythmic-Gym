@@ -1,18 +1,20 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "jordu19.github",
-  "orientation": "portrait",
-  "scope": "/",
-  "short_name": "jordu19.github",
-  "start_url": "/",
-  "theme_color": "#ffffff",
-  "id": "j19rs",
-  "description": "A rhythmic first sight randomizer",
+  "name": "Rhythmic Gym",
+  "short_name": "Rhythmic Gym",
+  "description": "Allenamento ritmico interattivo con letture, tutorial, metronomo e creazione di ritmiche.",
   "lang": "it",
-  "display_override": [
-    "minimal-ui",
-    "window-controls-overlay"
+  "start_url": "./rhythmic-gym-metronomo-suoni-groove-working.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#07070c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "rhythmic-gym-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
   ]
 }
